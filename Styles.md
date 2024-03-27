@@ -10,7 +10,7 @@ Much of IkirPlayer's versatility comes from its styling possibilities. This page
 * `.controlimage` - the `img` class that controls the icons on the playback buttons.
 * `.songbutton` - the `a` class that controls the playlist and song selection buttons.
   * `.songbutton:hover` - controls the style of the `.songbutton` when the cursor is hovering over it.
-* `iframe` - controls the inline frame which IkirPlayer controls. **Note that this is not a class, but an element definition. This is subject to change.**
+* `.ikirframe` - the `iframe` class that controls the style of the inline frame which IkirPlayer controls.
 * `.volumeslider` - the `input` class which controls the `range` volume slider.
   * `.volumeslider::-webkit-slider-thumb` - controls the indicator of the slider.
      * `.volumeslider::-webkit-slider-thumb:hover` - controls the indicator of the slider when the cursor is hovering over it.
