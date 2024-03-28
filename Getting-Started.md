@@ -6,6 +6,9 @@ To install IkirPlayer on your page, start by downloading:
 
 and placing them into your site directory.
 
+In the `head` element, enter this with the rest of your stylesheets:
+`<link href="/ikir.css" rel="stylesheet" type="text/css" media="all">`
+
 Then, choose the position where you want your player to be located. (For the purposes of the demonstration, we'll do the bottom of the `body` element.)
 Enter this into the page:
 ```
