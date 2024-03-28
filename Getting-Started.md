@@ -10,7 +10,7 @@ Then, choose the position where you want your player to be located. (For the pur
 Enter this into the page:
 ```
 <div class="ikirwrap" id="ikirwrap">
-    <iframe id="player" type="text/html" src="http://www.youtube.com/embed/M7lc1UVf-VE?enablejsapi=1" frameborder="0" style="position: 
+    <iframe class="ikirframe" id="player" type="text/html" src="http://www.youtube.com/embed/M7lc1UVf-VE?enablejsapi=1" frameborder="0" style="position: 
     absolute;width:0;height:0;border:0;"></iframe>
 </div>
 ```
