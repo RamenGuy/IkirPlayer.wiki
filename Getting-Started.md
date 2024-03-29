@@ -21,9 +21,9 @@ Make sure you include the `src` tag - the player won't work without it.
 
 Next, at the start of the `body` element, enter:
 
-`<script src="<path to ikirPlayer.js>" autoplay='<true/false>' shuffle='<true/false>'></script>`
+`<script src="<path to ikirPlayer.js>" playlist="<path to playlist.txt>" autoplay='<true/false>' shuffle='<true/false>'></script>`
 
-This will initialize IkirPlayer in your page. For an example of how you can style IkirPlayer, you can look at the source code for [my personal website](https://ramen-guy.neocities.org).
+This will initialize IkirPlayer in your page. If you want to use a different playlist on a certain page, just replace the `playlist` tag's value with the path to the `.txt` file of the desired playlist. For an example of how you can style IkirPlayer, you can look at the source code for [my personal website](https://ramen-guy.neocities.org).
 
 
 
